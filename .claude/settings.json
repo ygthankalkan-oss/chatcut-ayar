@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "chatcut-inc": {
+      "source": {
+        "source": "github",
+        "repo": "ChatCut-Inc/agent-plugin",
+        "ref": "main"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "chatcut@chatcut-inc": true
+  }
+}
